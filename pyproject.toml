@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triton-blackwell-shim"
+version = "0.2.0"
+description = "Blackwell/GB10 Triton bootstrap and diagnostics shim"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Leon Chlon"}]
+license = {text = "MIT"}
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+triton-blackwell-doctor = "triton_blackwell_shim.doctor:main"
+triton-blackwell-bootstrap-headers = "triton_blackwell_shim.bootstrap_headers:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["triton_blackwell_shim*"]

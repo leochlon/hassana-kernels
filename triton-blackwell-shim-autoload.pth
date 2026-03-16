@@ -1,0 +1,1 @@
+import triton_blackwell_shim.auto; triton_blackwell_shim.auto.install_quiet()
