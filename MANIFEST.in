@@ -1,2 +1,2 @@
-include README.md LICENSE RELEASE_CHECKLIST.md triton-blackwell-shim-autoload.pth
+include README.md LICENSE triton-blackwell-shim-autoload.pth
 recursive-include examples *.py
