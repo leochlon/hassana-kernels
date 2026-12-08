@@ -2,6 +2,8 @@
 
 CUDA kernels from Hassana Labs.
 
+![Results](assets/results.png)
+
 ## kernelbench.com problems (RTX PRO 6000)
 
 | Problem | Metric | Leaderboard #1 | Ours | Ours vs #1 | Number formats |
