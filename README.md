@@ -2,7 +2,7 @@
 
 Full-FP32-accuracy CUDA kernels for 3D and transposed convolutions and triangular matrix multiplication, from Hassana Labs.
 
-- **FP32 accuracy at faster than TF32 speed.** Every kernel matches PyTorch FP32 (TF32 off) to 1e-4 and still beats PyTorch with TF32 on: single convolutions 3.1–22.8× faster on an RTX PRO 6000, fused 3D convolution chains 2.4–28× faster on an H200.
+- **FP32 accuracy at faster than TF32 speed.** Every convolution and triangular kernel matches PyTorch FP32 (TF32 off) to 1e-4 and still beats PyTorch with TF32 on: single convolutions 3.1–22.8× faster on an RTX PRO 6000, fused 3D convolution chains 2.4–28× faster on an H200.
 - **Where these convolutions run.** Transposed 3D convolution is the upsampling layer of 3D U-Nets in medical image segmentation (MONAI) and physics surrogates (NVIDIA PhysicsNeMo); in 2D and 1D it upsamples seismic-inversion decoders (OpenFWI) and vocoders (HiFi-GAN).
 - **Where full FP32 is required.** Scientific and physics codes that switch TF32 off, outputs that must match a CPU or FP64 reference, numerical regression tests, and RL pipelines whose sampler and trainer must agree.
 - **Triangular matmul.** Computes only the triangle, a sixth of the full product's arithmetic; PyTorch has no triangular product, so `triu(A @ B)` pays for the whole matmul. Used in Cholesky and QR updates, triangular inverses, Kalman filters, Gaussian processes and second-order optimisers.
