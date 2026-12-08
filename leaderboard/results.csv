@@ -1,0 +1,5 @@
+problem,folder,metric,better,leaderboard_1_runs,ours_runs,leaderboard_1_median,ours_median,ours_vs_leaderboard_1
+GLM-5.2 fused MoE,leaderboard/glm52_fused_moe,peak fraction,higher,0.1075;0.1075;0.1074,0.1515;0.1511;0.1513,0.1075,0.1513,1.41
+DeepSeek NSA,leaderboard/deepseek_nsa,geomean ms,lower,0.0916;0.0913;0.0914,0.0838;0.0839;0.0834,0.0914,0.0838,1.09
+MegaQwen decode,leaderboard/megaqwen_decode,peak fraction,higher,0.0723;0.0733;0.0734,0.1463;0.1477;0.1475,0.0733,0.1475,2.01
+Kimi-Linear decode,leaderboard/kimi_linear_decode,speed-up over the reference,higher,61.88;65.17;64.05,78.03;70.28;75.70,64.05,75.70,1.18
